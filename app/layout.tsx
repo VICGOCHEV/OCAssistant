@@ -13,17 +13,17 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'OCAssistant',
+  title: 'ClawAI',
   description: 'Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app you already use. Setup takes about 5 minutes. No complicated steps or technical knowledge required.',
   generator: 'v0.app',
   openGraph: {
-    title: 'OCAssistant',
+    title: 'ClawAI',
     description: 'Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app you already use. Setup takes about 5 minutes. No complicated steps or technical knowledge required.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'OCAssistant',
+    title: 'ClawAI',
     description: 'Clears your inbox, sends emails, manages your calendar, checks you in for flights. All from WhatsApp, Telegram, or any chat app you already use. Setup takes about 5 minutes. No complicated steps or technical knowledge required.',
   },
   icons: {

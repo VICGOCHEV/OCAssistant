@@ -4,7 +4,7 @@ import { Quote } from "lucide-react"
 
 const testimonials = [
   {
-    quote: "OCAssistant completely changed how I manage my day. It feels like having a real personal assistant.",
+    quote: "ClawAI completely changed how I manage my day. It feels like having a real personal assistant.",
     author: "Sarah M.",
     role: "Entrepreneur"
   },
